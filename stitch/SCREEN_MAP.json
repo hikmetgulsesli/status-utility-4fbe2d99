@@ -1,0 +1,11 @@
+[
+  {
+    "screenId": "fbbe83881d794890adea5246b34c10a8",
+    "name": "Status Page - Status Utility",
+    "type": "app-screen",
+    "description": "Status Page ProductSpec surface",
+    "surfaceIds": [
+      "SURF_STATUS_PAGE"
+    ]
+  }
+]

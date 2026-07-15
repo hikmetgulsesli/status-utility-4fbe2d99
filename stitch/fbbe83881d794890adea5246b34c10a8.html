@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Status Utility - Status Page</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;  /* Preferred icon size */
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#76e2ff",
+                      "tertiary": "#004b59",
+                      "background": "#f9f9ff",
+                      "surface-container-high": "#e0e8ff",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#d7e3fb",
+                      "surface-bright": "#f9f9ff",
+                      "secondary-fixed-dim": "#bbc7de",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#d4e0f8",
+                      "surface-variant": "#d7e2ff",
+                      "on-secondary-fixed": "#101c2d",
+                      "surface-dim": "#cadaff",
+                      "tertiary-fixed": "#afecff",
+                      "on-secondary-container": "#576377",
+                      "on-primary-container": "#c4d2ff",
+                      "on-surface-variant": "#434654",
+                      "on-surface": "#041b3c",
+                      "surface-container": "#e8edff",
+                      "tertiary-fixed-dim": "#48d7f9",
+                      "surface-container-low": "#f1f3ff",
+                      "tertiary-container": "#006477",
+                      "primary-container": "#0052cc",
+                      "secondary": "#535f73",
+                      "inverse-surface": "#1d3052",
+                      "primary-fixed": "#dae2ff",
+                      "on-primary-fixed": "#001848",
+                      "surface-tint": "#0c56d0",
+                      "on-error": "#ffffff",
+                      "primary": "#003d9b",
+                      "outline": "#737685",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#0040a2",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed": "#001f27",
+                      "on-background": "#041b3c",
+                      "surface": "#f9f9ff",
+                      "inverse-on-surface": "#edf0ff",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#004e5d",
+                      "surface-container-highest": "#d7e2ff",
+                      "on-secondary-fixed-variant": "#3b475b",
+                      "outline-variant": "#c3c6d6",
+                      "inverse-primary": "#b2c5ff",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#b2c5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "gutter": "20px",
+                      "lg": "24px",
+                      "margin-desktop": "32px",
+                      "sm": "8px",
+                      "container-max": "1440px",
+                      "unit": "4px",
+                      "xl": "32px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Manrope"
+                      ],
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "Manrope"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-sm": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "10px",
+                              {
+                                      "lineHeight": "12px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md" data-surface-id="SURF_STATUS_PAGE">
+<!-- TopNavBar -->
+<header class="w-full border-b border-outline-variant bg-surface">
+<div class="flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Status Utility
+            </div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-sm">
+<button aria-label="refresh" class="p-2 rounded-full hover:bg-surface-container-low transition-colors text-secondary">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+</button>
+<button aria-label="settings" class="p-2 rounded-full hover:bg-surface-container-low transition-colors text-secondary">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="ml-2 w-8 h-8 rounded-full bg-surface-variant overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A generic user profile avatar placeholder, showing a simple minimalist silhouette against a solid light grey background, matching the corporate modern aesthetic of the UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYn2WIBLnkcxRas4UtrRjjdQ5A9u9DFVUx05WjPHMx-EQUw7NLmQDn9ddfEkoddWhVJeAh9Ik0sfR9x1CSwE5NIc9yMJ9ZNiy7kQCzJXz6HneaK_VH4LVtgoBusknpTrQz6JPdsMn9GpKBRB0oD3og9sKsSjvI-ndxsPETr9Eu_ywHK_UKqQE5w58rdCeC_sh2swR4c9BOI4ccYG65K3IBSX1ZS75uiw25jTjxNamJAfVGttIeIRKCz7Qh0oSaKKhp6aj-s59LcQ"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center p-margin-mobile md:p-margin-desktop w-full max-w-container-max mx-auto">
+<!-- Status Card -->
+<div class="w-full max-w-md bg-surface border border-outline-variant rounded-lg p-lg flex flex-col items-center gap-lg shadow-sm">
+<div class="text-center space-y-sm">
+<h1 class="font-headline-md text-headline-md text-on-surface">System Status</h1>
+<p class="font-body-sm text-body-sm text-secondary">Check the current operational status of the utility network.</p>
+</div>
+<!-- Status Indicator -->
+<div class="flex flex-col items-center gap-xs w-full py-md bg-surface-container-low rounded-DEFAULT border border-outline-variant">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Current Status</span>
+<div aria-label="Status value" class="font-display text-display text-primary font-bold transition-all duration-300" id="status-display" role="status">
+                    Ready
+                </div>
+</div>
+<!-- Action Area -->
+<div class="w-full pt-sm flex justify-center">
+<button class="w-full bg-primary-container text-on-primary rounded flex items-center justify-center gap-sm px-lg py-md font-label-md text-label-md hover:bg-primary transition-colors active:scale-95 duration-150" data-action="ACT_REFRESH_CLICK" id="refresh-btn">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+                    Refresh Status
+                </button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center py-md px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-md">
+<div class="font-headline-sm text-headline-sm text-primary">
+                Status Utility
+            </div>
+<div class="font-body-sm text-body-sm text-secondary">
+                Status Utility v2.4.0 • System Stable
+            </div>
+<nav class="flex gap-lg">
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors underline-offset-4 hover:underline" href="#">Terms</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors underline-offset-4 hover:underline" href="#">Support</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors underline-offset-4 hover:underline" href="#">Documentation</a>
+</nav>
+</div>
+</footer>
+<!-- Logic Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const statusDisplay = document.getElementById('status-display');
+            const refreshBtn = document.getElementById('refresh-btn');
+            
+            // Check local storage on load
+            const savedStatus = localStorage.getItem('utilityStatus');
+            if (savedStatus === 'refreshed') {
+                statusDisplay.textContent = 'Status refreshed';
+                statusDisplay.classList.remove('text-primary');
+                statusDisplay.classList.add('text-tertiary-container'); // Change color to indicate refreshed state
+            }
+
+            // Handle button click
+            refreshBtn.addEventListener('click', () => {
+                
+                // Add a small spin animation to the icon inside the button for feedback
+                const icon = refreshBtn.querySelector('.material-symbols-outlined');
+                icon.style.transition = 'transform 0.5s ease';
+                icon.style.transform = 'rotate(360deg)';
+                
+                setTimeout(() => {
+                    icon.style.transition = 'none';
+                    icon.style.transform = 'rotate(0deg)';
+                }, 500);
+
+                // Update text and value
+                statusDisplay.textContent = 'Status refreshed';
+                
+                // Visual feedback
+                statusDisplay.classList.remove('text-primary');
+                statusDisplay.classList.add('text-tertiary-container');
+                
+                // Pop effect
+                statusDisplay.style.transform = 'scale(1.05)';
+                setTimeout(() => {
+                    statusDisplay.style.transform = 'scale(1)';
+                }, 200);
+
+                // Persist state
+                localStorage.setItem('utilityStatus', 'refreshed');
+            });
+        });
+    </script>
+</body></html>

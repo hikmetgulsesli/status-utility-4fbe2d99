@@ -1,0 +1,11 @@
+[
+  {
+    "screenId": "fbbe83881d794890adea5246b34c10a8",
+    "title": "Status Page - Status Utility",
+    "htmlFile": "fbbe83881d794890adea5246b34c10a8.html",
+    "deviceType": "DESKTOP",
+    "surfaceIds": [
+      "SURF_STATUS_PAGE"
+    ]
+  }
+]
